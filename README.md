@@ -43,4 +43,4 @@ Settings > Apps > Installed apps > JS8clock > Uninstall. Then turn **Set time au
 
 Please include your log file. Open it from **Start menu > JS8clock settings and logs**, attach `js8clock.log`, and add a sentence on what you saw. Open an [issue](../../issues) or send it straight to the person who shared this link with you.
 
-Tested with JS8Call 2.2.0 and JS8Call Plus.
+Tested with JS8Call 2.2.0, 3.0.3 and JS8Call Plus.
