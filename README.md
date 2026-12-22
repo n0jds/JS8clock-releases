@@ -1,8 +1,8 @@
 # JS8clock
 
-**Keep your PC's clock right using the JS8 stations you already hear, with no internet needed.**
+**Keep your PC's clock accurate using the JS8 stations you already hear, with no internet or GPS needed.**
 
-JS8 only decodes when your clock is within about a second of everyone else's. Normally that means internet time. JS8clock reads JS8Call's ALL.TXT, works out how far off your clock is from the stations you're decoding, and nudges the clock when they agree it has drifted. That's handy in the field, during an outage, or anywhere without internet.
+JS8 only decodes when your clock is within about two seconds of everyone else's. Normally that means internet time or GPS is required to maintain clock accuracy. JS8clock reads JS8Call's ALL.TXT, works out how far off your clock is from the stations you're decoding, and nudges the clock when they agree it has drifted. That's handy in the field, during an outage, or anywhere without internet. 
 
 It never talks to JS8Call directly and never transmits. It only reads the ALL.TXT file.
 
